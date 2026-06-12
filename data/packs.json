@@ -1,0 +1,118 @@
+{
+  "packManuals": [
+    {
+      "id": "betterbedwars-standard",
+      "name": "Better Bedwars",
+      "tagline": "A 1.8.9 PVP Texture Pack. We make Bedwars, better.",
+      "description": "Better Bedwars is a texture pack that simplifies your experience while still keeping the original look and feel of Minecraft. The aim is to simplify your Bedwars experience by making stuff less distracting.",
+      "features": [
+        "Custom PVP-optimised sword and tool textures",
+        "Enhanced block outlines for easier bridging — bordered wool for speed bridging",
+        "Clearer inventory and GUI elements — simple, clean inventory design",
+        "Numbered hotbar for quick navigation",
+        "Progress bar breaking animation for blocks like Endstone and Obsidian",
+        "Bow power/range animation (Green → Yellow → Red)",
+        "Custom crosshair for better accuracy",
+        "Shorter swords for less obtrusive gameplay",
+        "Potato hunger bar and custom hearts",
+        "Lightweight — minimal FPS impact"
+      ],
+      "compatibility": {
+        "java": ["1.8.9+"],
+        "bedrock": ["1.21+"]
+      },
+      "supportedEditions": ["Java Edition", "Bedrock Edition"],
+      "category": "PVP",
+      "modrinthSlug": "betterbedwars",
+      "downloadCounts": {
+        "curseforge": 85000,
+        "planetminecraft": 45000,
+        "modrinth": 107730
+      },
+      "downloadUrls": {
+        "curseforge": "https://www.curseforge.com/minecraft/texture-packs/betterbedwars",
+        "modrinth": "https://modrinth.com/resourcepack/betterbedwars",
+        "planetminecraft": "https://www.planetminecraft.com/texture-pack/betterbedwars/",
+        "curseforgeBedrock": "https://www.curseforge.com/minecraft-bedrock/texture-packs/betterbedwars",
+        "mcpedl": "https://mcpedl.com/betterbedwars/"
+      },
+      "latestVersion": "7.1.0",
+      "installInstructions": {
+        "java": [
+          "Download the pack from your preferred platform (CurseForge, Modrinth, or PlanetMinecraft).",
+          "Open Minecraft and navigate to Options > Resource Packs.",
+          "Click 'Open Pack Folder' to open the resourcepacks directory.",
+          "Move the downloaded .zip file into the resourcepacks folder.",
+          "Return to Minecraft, select the pack from the list, and click Done."
+        ],
+        "bedrock": [
+          "Download the .mcpack file from CurseForge or MCPEDL.",
+          "Open the downloaded file — Minecraft should launch and import it automatically.",
+          "Go to Settings > Global Resources and activate Better Bedwars.",
+          "If automatic import fails, rename the file to .zip, extract it, and move the folder to the resource_packs directory."
+        ]
+      },
+      "recommendedSettings": {
+        "java": {
+          "Graphics": "Fancy",
+          "Brightness": "Bright",
+          "Render Distance": "8+ chunks",
+          "VSync": "Off for maximum FPS",
+          "Smooth Lighting": "Minimum",
+          "Custom Sky": "ON (for Special Edition)"
+        }
+      }
+    },
+    {
+      "id": "betterbedwars-se",
+      "name": "Better Bedwars — Special Edition",
+      "tagline": "The Special Edition with custom skybox, red-themed UI, and exclusive visuals.",
+      "description": "Better Bedwars Special Edition (SE) is an enhanced version of the standard pack featuring a custom skybox (requires OptiFine), red-themed hearts and XP bar, watermelon hunger bar, exclusive bed textures, and a unique skybox experience. For the full SE experience, OptiFine is recommended.",
+      "features": [
+        "All features from the standard Better Bedwars pack",
+        "Custom skybox — unique sky textures (requires OptiFine)",
+        "Red soft hearts instead of yellow",
+        "Watermelon hunger bar instead of potato",
+        "Red XP bar instead of brown",
+        "Red settings background",
+        "Red Better Bedwars bed textures (pre-1.12)",
+        "Exclusive custom skybox"
+      ],
+      "compatibility": {
+        "java": ["1.8.9+"],
+        "bedrock": []
+      },
+      "supportedEditions": ["Java Edition"],
+      "category": "PVP",
+      "modrinthSlug": "betterbedwars",
+      "downloadCounts": {},
+      "downloadUrls": {
+        "modrinth": "https://modrinth.com/resourcepack/betterbedwars"
+      },
+      "latestVersion": "7.1.0SE",
+      "installInstructions": {
+        "java": [
+          "Download the Special Edition (SE) version from Modrinth or CurseForge.",
+          "Open Minecraft and go to Options > Resource Packs.",
+          "Click 'Open Pack Folder' and move the .zip file into the resourcepacks folder.",
+          "Enable the pack and ensure OptiFine is installed.",
+          "Go to Video Settings > Quality > Custom Sky: ON for the skybox to work."
+        ],
+        "bedrock": []
+      },
+      "recommendedSettings": {
+        "java": {
+          "OptiFine": "Required for Custom Sky features",
+          "Custom Sky": "ON",
+          "Graphics": "Fancy",
+          "Brightness": "Bright"
+        }
+      }
+    }
+  ],
+  "downloadCountSources": {
+    "modrinth": "https://api.modrinth.com/v2/project/",
+    "curseforge": "https://www.curseforge.com/minecraft/texture-packs/betterbedwars",
+    "planetminecraft": "https://www.planetminecraft.com/texture-pack/betterbedwars/"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Better Bedwars Server",
+  "ip": "play.betterbedwars.com",
+  "status": "online",
+  "supportedVersions": ["1.8.9", "1.9", "1.10", "1.11", "1.12", "1.13", "1.14", "1.15", "1.16", "1.17", "1.18", "1.19", "1.20", "1.21"],
+  "description": "The official Better Bedwars Minecraft server. Play competitive Bedwars with texture pack integration, custom maps, and an active community.",
+  "features": [
+    "Competitive Bedwars with custom maps",
+    "Texture pack auto-install on join",
+    "Stats tracking and leaderboards",
+    "Ranked and casual modes",
+    "Active staff and moderation",
+    "Regular tournaments and events"
+  ],
+  "rules": [
+    "No hacking, cheating, or using unfair modifications",
+    "No excessive toxicity, harassment, or hate speech",
+    "No exploiting bugs or glitches",
+    "No advertising other servers",
+    "Respect all players and staff members",
+    "Follow the instructions of staff members at all times"
+  ],
+  "staff": [
+    {
+      "name": "Colin",
+      "role": "Owner & Developer",
+      "minecraftUsername": "Colin"
+    },
+    {
+      "name": "Matt",
+      "role": "Lead Developer",
+      "minecraftUsername": "Matt"
+    }
+  ],
+  "joinInstructions": [
+    "Open Minecraft and click Multiplayer.",
+    "Click 'Add Server' to open the server editor.",
+    "Enter any name (e.g. 'Better Bedwars').",
+    "Enter the server IP: play.betterbedwars.com",
+    "Click Done, select the server from your list, and click Join Server."
+  ]
+}

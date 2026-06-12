@@ -1,0 +1,289 @@
+[
+  {
+    "id": "2v0hBlZE",
+    "slug": "betterbedwars",
+    "title": "Better Bedwars.",
+    "description": "Better Bedwars is a texture pack that simplifies your experience while still keeping the original look and feel of Minecraft. The aim is to simplify your Bedwars experience by making stuff less distracting.",
+    "downloads": 107733,
+    "followers": 52,
+    "icon_url": "https://cdn.modrinth.com/data/2v0hBlZE/b1c6e4aecfea9d8d4046c7a43a88f16d1840ee40.png",
+    "gallery": [
+      {
+        "url": "https://cdn.modrinth.com/data/2v0hBlZE/images/a63aa322d5d610ea9ada883690a9f34efa158c15_350.webp",
+        "raw_url": "https://cdn.modrinth.com/data/2v0hBlZE/images/a63aa322d5d610ea9ada883690a9f34efa158c15.png",
+        "title": "Better Bedwars.",
+        "description": "Better Bedwars is a texture pack that simplifies your experience while still keeping the original look and feel of Minecraft. The aim is to simplify your Bedwars experience by making stuff less distracting."
+      },
+      {
+        "url": "https://cdn.modrinth.com/data/2v0hBlZE/images/b162afae031d5f288f44f49e00a83a1b5181dc13_350.webp",
+        "raw_url": "https://cdn.modrinth.com/data/2v0hBlZE/images/0c9d815521833033b1e1a9ce07eb2ac59ec6249d.png",
+        "title": "Better Bedwars. Banner Card",
+        "description": null
+      },
+      {
+        "url": "https://cdn.modrinth.com/data/2v0hBlZE/images/3a970bda34b494d95576132519e4d437ea29cfed_350.webp",
+        "raw_url": "https://cdn.modrinth.com/data/2v0hBlZE/images/3a970bda34b494d95576132519e4d437ea29cfed.png",
+        "title": "Cleaner Lobbies",
+        "description": "cause who doesn't love a better looking lobby"
+      },
+      {
+        "url": "https://cdn.modrinth.com/data/2v0hBlZE/images/0335f8514d1f99ccc6e77cef4be317b3f8020a0f.png",
+        "raw_url": "https://cdn.modrinth.com/data/2v0hBlZE/images/0335f8514d1f99ccc6e77cef4be317b3f8020a0f.png",
+        "title": "Custom Yellow Hearts",
+        "description": "to give the pack a little spice and personality"
+      },
+      {
+        "url": "https://cdn.modrinth.com/data/2v0hBlZE/images/205b80ddb45841fcb09a254e4a449f545a265fca.png",
+        "raw_url": "https://cdn.modrinth.com/data/2v0hBlZE/images/205b80ddb45841fcb09a254e4a449f545a265fca.png",
+        "title": "Potato Hunger Bar",
+        "description": "cause why not"
+      },
+      {
+        "url": "https://cdn.modrinth.com/data/2v0hBlZE/images/4ee08916cd2245be82cb76d49966c6a7dc34b8a4.png",
+        "raw_url": "https://cdn.modrinth.com/data/2v0hBlZE/images/4ee08916cd2245be82cb76d49966c6a7dc34b8a4.png",
+        "title": "Custom Crosshair",
+        "description": "For getting Better Hits, Critical Hits, and Overall Accuracy"
+      },
+      {
+        "url": "https://cdn.modrinth.com/data/2v0hBlZE/images/8899bfdc8d27e62cf630fdee83664a1aa50e9b74_350.webp",
+        "raw_url": "https://cdn.modrinth.com/data/2v0hBlZE/images/8899bfdc8d27e62cf630fdee83664a1aa50e9b74.png",
+        "title": "Shorter Swords",
+        "description": "For less obtrusive gameplay, keep your eyes on the player not on the sword"
+      },
+      {
+        "url": "https://cdn.modrinth.com/data/2v0hBlZE/images/b1fcd0052da72dda1bb201d695e097ffcd2f490a_350.webp",
+        "raw_url": "https://cdn.modrinth.com/data/2v0hBlZE/images/b1fcd0052da72dda1bb201d695e097ffcd2f490a.png",
+        "title": "Bow Power/Range Animation",
+        "description": "Green - Lower Power & Short Range,  Yellow - Medium Power & Medium Range,  Red - High Power & Long Range"
+      },
+      {
+        "url": "https://cdn.modrinth.com/data/2v0hBlZE/images/eceafb064ec7671cab356595ee3c6b42f3005952_350.webp",
+        "raw_url": "https://cdn.modrinth.com/data/2v0hBlZE/images/eceafb064ec7671cab356595ee3c6b42f3005952.png",
+        "title": "Progress Bar Breaking Animation",
+        "description": "To easily tell how close you are to breaking a block. Really useful when breaking blocks like \"Endstone\" or \"Obsidian\"\n\n"
+      },
+      {
+        "url": "https://cdn.modrinth.com/data/2v0hBlZE/images/01c5d57f763e6a27251f2ed0d4876e13e9200a38_350.webp",
+        "raw_url": "https://cdn.modrinth.com/data/2v0hBlZE/images/01c5d57f763e6a27251f2ed0d4876e13e9200a38.png",
+        "title": "Outlined/Bordered Wool",
+        "description": "For easy speed bridging"
+      },
+      {
+        "url": "https://cdn.modrinth.com/data/2v0hBlZE/images/379af31b560f2bb95a2527270bf20b46a60af4f7.png",
+        "raw_url": "https://cdn.modrinth.com/data/2v0hBlZE/images/379af31b560f2bb95a2527270bf20b46a60af4f7.png",
+        "title": "Numbered Hotbar",
+        "description": "Quick navigation"
+      },
+      {
+        "url": "https://cdn.modrinth.com/data/2v0hBlZE/images/3e84bc8627d57b080ce1d13b07da3497932f006e_350.webp",
+        "raw_url": "https://cdn.modrinth.com/data/2v0hBlZE/images/3e84bc8627d57b080ce1d13b07da3497932f006e.png",
+        "title": "Simple Inventory",
+        "description": "It's just that simple."
+      }
+    ],
+    "categories": [
+      "16x",
+      "combat",
+      "simplistic"
+    ],
+    "versions": [
+      {
+        "id": "MTcVJD6A",
+        "name": "7.1.0",
+        "version_number": "7.1.0",
+        "date_published": "2026-05-27T01:50:26.043030Z",
+        "downloads": 3766,
+        "changelog": "- Added a new End Stone texture\n- Added a new Coarse Dirt texture\n- Changed the Fireball texture\n- Added new Sand and Red Sand textures for all Sand block variants\n- Made the XP bar slightly wider to better fit three and four digit XP levels\n- Changed the background that is displayed behind the player doll in the inventory to match that of the current spruce planks texture\n- Added custom Music Disc \"Lilac\"(credit to Kevin McLellan on all streaming platforms)\n- Changed the Basic Particle used by Redstone, Fire, and Torches to be HD on older versions (will be added to newer versions in a future update)\n- Fixed a bug that would cause text to not appear on any of the buttons on version 26.1 (Thanks to Chair/@cha1r_1 on Discord)\n- Updated Splash Texts\n- CELEBRATED 5 YEARS OF BETTER BEDWARS!",
+        "version_type": "release",
+        "game_versions": [
+          "1.8.9"
+        ],
+        "loaders": [
+          "minecraft"
+        ],
+        "files": [
+          {
+            "url": "https://cdn.modrinth.com/data/2v0hBlZE/versions/MTcVJD6A/BetterBedwars.zip",
+            "filename": "BetterBedwars.zip",
+            "size": 15092041,
+            "primary": true
+          }
+        ]
+      },
+      {
+        "id": "h8Ls9YTV",
+        "name": "7.1.0SE",
+        "version_number": "7.1.0SE",
+        "date_published": "2026-05-27T01:49:21.143762Z",
+        "downloads": 44,
+        "changelog": "- Added a new End Stone texture\n- Added a new Coarse Dirt texture\n- Changed the Fireball texture\n- Added new Sand and Red Sand textures for all Sand block variants\n- Made the XP bar slightly wider to better fit three and four digit XP levels\n- Changed the background that is displayed behind the player doll in the inventory to match that of the current spruce planks texture\n- Added custom Music Disc \"Lilac\"(credit to Kevin McLellan on all streaming platforms)\n- Changed the Basic Particle used by Redstone, Fire, and Torches to be HD on older versions (will be added to newer versions in a future update)\n- Fixed a bug that would cause text to not appear on any of the buttons on version 26.1 (Thanks to Chair/@cha1r_1 on Discord)\n- Updated Splash Texts\n- CELEBRATED 5 YEARS OF BETTER BEDWARS!",
+        "version_type": "release",
+        "game_versions": [
+          "1.8.9"
+        ],
+        "loaders": [
+          "minecraft"
+        ],
+        "files": [
+          {
+            "url": "https://cdn.modrinth.com/data/2v0hBlZE/versions/h8Ls9YTV/BetterBedwarsSE.zip",
+            "filename": "BetterBedwarsSE.zip",
+            "size": 44791566,
+            "primary": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "XKVfWpM1",
+    "slug": "betterbedwars-reimagined",
+    "title": "Better Bedwars: Reimagined",
+    "description": "A remix of Better Bedwars with a slightly different style.",
+    "downloads": 6601,
+    "followers": 3,
+    "icon_url": "https://cdn.modrinth.com/data/XKVfWpM1/757fa3f73e187e70d3c48f624596568da2364bbe.png",
+    "gallery": [
+      {
+        "url": "https://cdn.modrinth.com/data/XKVfWpM1/images/925a4d1e52be4035e267d779b97167cc98aa8dab_350.webp",
+        "raw_url": "https://cdn.modrinth.com/data/XKVfWpM1/images/925a4d1e52be4035e267d779b97167cc98aa8dab.png",
+        "title": "Banner",
+        "description": null
+      },
+      {
+        "url": "https://cdn.modrinth.com/data/XKVfWpM1/images/750a7b33c2e935e31f8f3c6583981ce379a0f2f4.png",
+        "raw_url": "https://cdn.modrinth.com/data/XKVfWpM1/images/750a7b33c2e935e31f8f3c6583981ce379a0f2f4.png",
+        "title": "Item Texture Previews",
+        "description": null
+      },
+      {
+        "url": "https://cdn.modrinth.com/data/XKVfWpM1/images/6e5aa47c43f07af2a6773c408d19bc9375cb5904_350.webp",
+        "raw_url": "https://cdn.modrinth.com/data/XKVfWpM1/images/6e5aa47c43f07af2a6773c408d19bc9375cb5904.png",
+        "title": "Block Texture Previews",
+        "description": null
+      }
+    ],
+    "categories": [
+      "16x",
+      "combat",
+      "simplistic"
+    ],
+    "versions": [
+      {
+        "id": "8j2AGDRg",
+        "name": "BetterBedwars: Reimagined",
+        "version_number": "1.3.1-release",
+        "date_published": "2026-05-02T17:37:35.901016Z",
+        "downloads": 2349,
+        "changelog": "### 🆕 Bug Fix\n - Simple bug fix",
+        "version_type": "release",
+        "game_versions": [
+          "1.8.9"
+        ],
+        "loaders": [
+          "minecraft"
+        ],
+        "files": [
+          {
+            "url": "https://cdn.modrinth.com/data/XKVfWpM1/versions/8j2AGDRg/BetterBedwarsRE%201.3.1.zip",
+            "filename": "BetterBedwarsRE 1.3.1.zip",
+            "size": 6313152,
+            "primary": true
+          }
+        ]
+      },
+      {
+        "id": "QQhZEUps",
+        "name": "BetterBedwars: Reimagined",
+        "version_number": "1.3.0-release",
+        "date_published": "2026-05-02T12:59:24.227779Z",
+        "downloads": 12,
+        "changelog": "### 🆕 Fire, Lava, Breaking, Sky, Branding\n - BetterFire, BetterLava, BetterBreaking, BetterSky, BetterBranding.",
+        "version_type": "release",
+        "game_versions": [
+          "1.8.9"
+        ],
+        "loaders": [
+          "minecraft"
+        ],
+        "files": [
+          {
+            "url": "https://cdn.modrinth.com/data/XKVfWpM1/versions/QQhZEUps/BetterBedwarsRE%201.3.0.zip",
+            "filename": "BetterBedwarsRE 1.3.0.zip",
+            "size": 9467816,
+            "primary": true
+          }
+        ]
+      },
+      {
+        "id": "VFNmycLu",
+        "name": "BetterBedwars: Reimagined",
+        "version_number": "1.2.0-release",
+        "date_published": "2026-03-11T17:41:59.894295Z",
+        "downloads": 2866,
+        "changelog": "### 🆕 Apples and GUI\n - BetterGUI, BetterApples.",
+        "version_type": "release",
+        "game_versions": [
+          "1.8.9"
+        ],
+        "loaders": [
+          "minecraft"
+        ],
+        "files": [
+          {
+            "url": "https://cdn.modrinth.com/data/XKVfWpM1/versions/VFNmycLu/BetterBedwarsRE%201.2.0.zip",
+            "filename": "BetterBedwarsRE 1.2.0.zip",
+            "size": 7361192,
+            "primary": true
+          }
+        ]
+      },
+      {
+        "id": "Dx9sR2Rd",
+        "name": "BetterBedwars: Reimagined",
+        "version_number": "1.1.0-beta",
+        "date_published": "2026-02-08T19:49:07.530468Z",
+        "downloads": 1367,
+        "changelog": "### 🆕 Small Improvements\n - BetterBed, BetterSky.",
+        "version_type": "beta",
+        "game_versions": [
+          "1.8.9"
+        ],
+        "loaders": [
+          "minecraft"
+        ],
+        "files": [
+          {
+            "url": "https://cdn.modrinth.com/data/XKVfWpM1/versions/Dx9sR2Rd/BetterBedwarsReimagined%201.1.0.zip",
+            "filename": "BetterBedwarsReimagined 1.1.0.zip",
+            "size": 7357326,
+            "primary": true
+          }
+        ]
+      },
+      {
+        "id": "c9lwUoQg",
+        "name": "BetterBedwars: Reimagined",
+        "version_number": "1.0.0-beta",
+        "date_published": "2026-02-08T17:58:51.309246Z",
+        "downloads": 9,
+        "changelog": "### 🆕 Release\n- Everything added.",
+        "version_type": "beta",
+        "game_versions": [
+          "1.8.9"
+        ],
+        "loaders": [
+          "minecraft"
+        ],
+        "files": [
+          {
+            "url": "https://cdn.modrinth.com/data/XKVfWpM1/versions/c9lwUoQg/BetterBedwarsReimagined%201.0.0.zip",
+            "filename": "BetterBedwarsReimagined 1.0.0.zip",
+            "size": 5831285,
+            "primary": true
+          }
+        ]
+      }
+    ]
+  }
+]

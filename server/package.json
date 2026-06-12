@@ -1,0 +1,10 @@
+{
+  "name": "betterbedwars-server",
+  "version": "1.0.0",
+  "description": "Better Bedwars website server with Modrinth collection support",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "fetch": "node fetch-modrinth.js"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "versions": [
+    {
+      "version": "7.1.0",
+      "packId": "betterbedwars",
+      "releaseDate": "2026-05-27",
+      "downloadUrl": "https://cdn.modrinth.com/data/2v0hBlZE/versions/MTcVJD6A/BetterBedwars.zip",
+      "fileSize": "15.1 MB",
+      "supportedMinecraftVersions": ["1.8.9"],
+      "edition": "Java",
+      "highlights": ["New End Stone and Coarse Dirt textures", "Changed Fireball texture", "New Sand and Red Sand textures", "Wider XP bar", "Custom Music Disc 'Lilac'", "HD basic particle on older versions"],
+      "downloadLinks": {
+        "modrinth": "https://cdn.modrinth.com/data/2v0hBlZE/versions/MTcVJD6A/BetterBedwars.zip",
+        "curseforge": "https://www.curseforge.com/minecraft/texture-packs/betterbedwars",
+        "planetminecraft": "https://www.planetminecraft.com/texture-pack/betterbedwars/"
+      }
+    },
+    {
+      "version": "7.1.0SE",
+      "packId": "betterbedwars",
+      "releaseDate": "2026-05-27",
+      "downloadUrl": "https://cdn.modrinth.com/data/2v0hBlZE/versions/h8Ls9YTV/BetterBedwarsSE.zip",
+      "fileSize": "44.8 MB",
+      "supportedMinecraftVersions": ["1.8.9"],
+      "edition": "Java",
+      "highlights": ["Special Edition features", "Custom skybox", "Red-themed UI", "Watermelon hunger bar"],
+      "downloadLinks": {
+        "modrinth": "https://cdn.modrinth.com/data/2v0hBlZE/versions/h8Ls9YTV/BetterBedwarsSE.zip",
+        "curseforge": "https://www.curseforge.com/minecraft/texture-packs/betterbedwars"
+      }
+    }
+  ]
+}

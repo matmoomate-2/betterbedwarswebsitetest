@@ -1,0 +1,127 @@
+{
+  "categories": [
+    {
+      "id": "installation",
+      "name": "Installation",
+      "icon": "download"
+    },
+    {
+      "id": "compatibility",
+      "name": "Compatibility",
+      "icon": "settings"
+    },
+    {
+      "id": "performance",
+      "name": "Performance",
+      "icon": "zap"
+    },
+    {
+      "id": "troubleshooting",
+      "name": "Troubleshooting",
+      "icon": "help-circle"
+    },
+    {
+      "id": "multiplayer",
+      "name": "Multiplayer",
+      "icon": "users"
+    },
+    {
+      "id": "settings",
+      "name": "Resource Pack Settings",
+      "icon": "sliders"
+    }
+  ],
+  "articles": [
+    {
+      "id": "how-to-install-java",
+      "title": "How do I install Better Bedwars on Java Edition?",
+      "category": "installation",
+      "content": "<p>Installing Better Bedwars on Java Edition is straightforward:</p><ol><li>Download the pack from CurseForge, Modrinth, or PlanetMinecraft.</li><li>Open Minecraft and go to <strong>Options > Resource Packs</strong>.</li><li>Click <strong>'Open Pack Folder'</strong> to open the <code>resourcepacks</code> directory.</li><li>Move the downloaded <code>.zip</code> file into this folder.</li><li>Return to Minecraft, select Better Bedwars from the list, and click <strong>Done</strong>.</li></ol><p>The pack will load immediately. If you don't see it, try restarting Minecraft.</p>",
+      "relatedArticles": ["how-to-install-bedrock", "pack-not-showing"]
+    },
+    {
+      "id": "how-to-install-bedrock",
+      "title": "How do I install Better Bedwars on Bedrock Edition?",
+      "category": "installation",
+      "content": "<p>For Bedrock Edition (MCPE/Windows 10/iOS/Android):</p><ol><li>Download the <code>.mcpack</code> file from CurseForge or MCPEDL.</li><li>Open the downloaded file — Minecraft should launch and import it automatically.</li><li>Go to <strong>Settings > Global Resources</strong> and activate Better Bedwars.</li></ol><p>If the automatic import doesn't work, rename the file extension from <code>.mcpack</code> to <code>.zip</code>, extract the contents, and move the folder to <code>com.mojang/resource_packs/</code> on your device.</p>",
+      "relatedArticles": ["how-to-install-java", "pack-not-showing"]
+    },
+    {
+      "id": "pack-not-showing",
+      "title": "The pack isn't showing up in my resource packs list",
+      "category": "troubleshooting",
+      "content": "<p>If Better Bedwars doesn't appear in your resource packs list, try the following:</p><ul><li><strong>Restart Minecraft</strong> completely after placing the pack in the folder.</li><li><strong>Check the folder location</strong> — make sure you placed the <code>.zip</code> file directly in the <code>resourcepacks</code> folder, not a subfolder.</li><li><strong>Don't extract the zip</strong> — Minecraft reads the pack directly from the compressed file.</li><li><strong>Verify the download</strong> — try re-downloading the pack in case the file was corrupted.</li><li><strong>Check your Minecraft version</strong> — this pack is designed for 1.8.9 (Java) or 1.21+ (Bedrock).</li></ul><p>If none of these work, join our Discord for help.</p>",
+      "relatedArticles": ["how-to-install-java", "how-to-install-bedrock", "compatible-versions"]
+    },
+    {
+      "id": "compatible-versions",
+      "title": "Which Minecraft versions is Better Bedwars compatible with?",
+      "category": "compatibility",
+      "content": "<p>Better Bedwars supports the following Minecraft versions:</p><ul><li><strong>Java Edition:</strong> 1.8.9 (primary target)</li><li><strong>Bedrock Edition:</strong> 1.21 and above</li></ul><p>The pack is specifically optimised for 1.8.9 PVP on Java Edition. While it may work on other versions, the textures are designed with 1.8.9's rendering in mind. Using it on newer Java versions may cause minor visual inconsistencies.</p>",
+      "relatedArticles": ["will-work-newer-versions", "optifine-required"]
+    },
+    {
+      "id": "will-work-newer-versions",
+      "title": "Will the pack work on newer Minecraft versions?",
+      "category": "compatibility",
+      "content": "<p>Better Bedwars is primarily designed for <strong>Minecraft Java Edition 1.8.9</strong>. The pack may load on newer versions, but textures and GUI elements might not display as intended due to changes in Minecraft's rendering system.</p><p><strong>For Bedrock Edition</strong>, the pack is compatible with version 1.21 and newer. If you're on an older Bedrock version, consider updating Minecraft.</p>",
+      "relatedArticles": ["compatible-versions"]
+    },
+    {
+      "id": "optifine-required",
+      "title": "Do I need OptiFine to use Better Bedwars?",
+      "category": "compatibility",
+      "content": "<p><strong>No, OptiFine is not required.</strong> Better Bedwars works perfectly with the default Minecraft resource pack system. All core textures function without any mods.</p><p>However, if you use <strong>OptiFine</strong>, you'll get access to optional features like custom item textures and connected glass textures. OptiFine is recommended for the best visual experience but is entirely optional.</p>",
+      "relatedArticles": ["compatible-versions", "fps-optimization"]
+    },
+    {
+      "id": "fps-optimization",
+      "title": "How can I maximise FPS while using this pack?",
+      "category": "performance",
+      "content": "<p>Better Bedwars is designed to be lightweight, but you can further optimise performance:</p><ul><li><strong>Turn VSync off</strong> in Minecraft video settings.</li><li><strong>Set Render Distance</strong> to 8 chunks or lower.</li><li><strong>Set Smooth Lighting</strong> to Minimum.</li><li><strong>Turn off particles</strong> or set them to Minimum.</li><li><strong>Use Fast graphics</strong> instead of Fancy if needed.</li><li><strong>Allocate more RAM</strong> to Minecraft in your launcher settings.</li></ul><p>The pack uses 16x resolution textures, so it has minimal impact on performance compared to HD packs.</p>",
+      "relatedArticles": ["optifine-required", "pack-not-showing"]
+    },
+    {
+      "id": "bedwars-server-recommendations",
+      "title": "Which Bedwars servers work best with this pack?",
+      "category": "multiplayer",
+      "content": "<p>Better Bedwars works great on any Bedwars server! The pack is designed to enhance the Bedwars experience regardless of which server you play on. Popular servers include:</p><ul><li><strong>Hypixel</strong> — The most popular Bedwars server with multiple modes.</li><li><strong>PvPLand</strong> — Great for competitive Bedwars.</li><li><strong>Mineplex</strong> — Offers unique Bedwars variations.</li></ul><p>The pack doesn't modify gameplay mechanics, so it's allowed on all servers.</p>",
+      "relatedArticles": ["compatible-versions", "how-to-install-java"]
+    },
+    {
+      "id": "server-resource-packs",
+      "title": "What if a server forces its own resource pack?",
+      "category": "settings",
+      "content": "<p>Some servers require their own resource pack to connect. When this happens, the server's pack will override Better Bedwars. Here are your options:</p><ul><li><strong>Disable server resource packs</strong> in Minecraft's resource pack settings — you won't see the server's pack, but you may be disconnected.</li><li><strong>Load Better Bedwars after the server pack</strong> — go to Options > Resource Packs and move Better Bedwars above the server pack to prioritise it.</li><li>Some servers allow you to <strong>reconnect without the pack</strong> after the initial connection.</li></ul>",
+      "relatedArticles": ["how-to-install-java", "bedwars-server-recommendations"]
+    },
+    {
+      "id": "resolution-info",
+      "title": "What resolution is Better Bedwars?",
+      "category": "performance",
+      "content": "<p>Better Bedwars uses <strong>16x resolution</strong> — the default Minecraft texture size. This means:</p><ul><li>Minimal impact on performance and FPS.</li><li>Compatible with all systems, including low-end PCs.</li><li>Consistent with Minecraft's default art style.</li><li>Works well with all vanilla-friendly PVP modifications.</li></ul><p>The 16x resolution ensures the pack remains accessible to everyone while still offering noticeable visual improvements.</p>",
+      "relatedArticles": ["fps-optimization", "optifine-required"]
+    },
+    {
+      "id": "pack-conflicts",
+      "title": "Can I use Better Bedwars with other resource packs?",
+      "category": "troubleshooting",
+      "content": "<p>When multiple resource packs are active, Minecraft loads them in order from top to bottom. To use Better Bedwars with other packs:</p><ul><li><strong>Place Better Bedwars at the bottom</strong> (highest priority) so its textures take precedence.</li><li>Packs above it will only affect textures not included in Better Bedwars.</li><li>Some packs may conflict — if you notice missing textures, try disabling other packs.</li></ul><p>For the best experience, we recommend using Better Bedwars as your only resource pack.</p>",
+      "relatedArticles": ["how-to-install-java", "server-resource-packs"]
+    },
+    {
+      "id": "bug-report",
+      "title": "How do I report a bug or issue?",
+      "category": "troubleshooting",
+      "content": "<p>If you encounter a bug or issue with Better Bedwars, you can report it through any of these channels:</p><ul><li><strong>Join our Discord server</strong> and post in the #bug-reports channel.</li><li><strong>Create an issue on GitHub</strong> at github.com/betterbedwars.</li><li><strong>Send us an email</strong> at support@betterbedwars.com.</li></ul><p>When reporting, please include: your Minecraft version, screenshots of the issue, and a brief description of what's happening.</p>",
+      "relatedArticles": ["pack-not-showing", "pack-conflicts"]
+    },
+    {
+      "id": "shader-compatibility",
+      "title": "Does Better Bedwars work with shaders?",
+      "category": "compatibility",
+      "content": "<p>Better Bedwars is compatible with most shader packs, but there are some considerations:</p><ul><li><strong>OptiFine shaders</strong> work, but some block textures may appear differently due to shader lighting calculations.</li><li><strong>Iris Shaders</strong> (for Fabric/Quilt) work with the pack.</li><li>Some shaders may cause <strong>z-fighting</strong> on certain blocks — this is a shader issue, not a pack issue.</li></ul><p>For competitive PVP, we recommend playing without shaders for maximum visibility and FPS.</p>",
+      "relatedArticles": ["optifine-required", "fps-optimization"]
+    }
+  ]
+}

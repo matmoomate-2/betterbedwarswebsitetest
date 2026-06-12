@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Better Bedwars — PVP Texture Pack for Minecraft</title>
+  <meta name="description" content="Better Bedwars is a PVP-optimised texture pack for Minecraft 1.8.9. Download the pack, join the server, and make Bedwars better.">
+  <meta name="keywords" content="Minecraft, Bedwars, texture pack, resource pack, PVP, 1.8.9, Better Bedwars">
+  <link rel="icon" type="image/x-icon" href="/favicon-16x16.ico" sizes="16x16">
+  <link rel="icon" type="image/x-icon" href="/favicon-32x32.ico" sizes="32x32">
+  <link rel="icon" type="image/png" href="/favicon-32x32.png" sizes="32x32">
+  <link rel="icon" type="image/png" href="/favicon-16x16.png" sizes="16x16">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+  <script src="/js/app.js" defer></script>
+  <script src="/js/site.js" defer></script>
+</head>
+<body>
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div>
+        <h1 class="fade-in">Better<span> Bedwars</span>.</h1>
+        <p class="fade-in fade-in-delay-1">A Minecraft texture pack. We make Bedwars, better.</p>
+        <div class="hero-actions fade-in fade-in-delay-2">
+          <a href="/pages/downloads.html" class="btn btn-primary btn-lg">Download Now</a>
+          <a href="/pages/server.html" class="btn btn-lg">Join the Server</a>
+          <a href="/pages/packs.html" class="btn btn-lg">Browse Packs</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Overview Section -->
+    <section class="hero-overview">
+      <div class="container">
+        <div class="hero-overview-grid">
+          <div class="hero-overview-text fade-in">
+            <p class="section-label">Overview</p>
+            <h2 id="heroTitle">Loading...</h2>
+            <p id="heroDescription">Loading packs from Modrinth collection...</p>
+            <div class="mt-24">
+              <a href="/pages/packs.html" class="btn btn-primary">Explore Packs</a>
+            </div>
+          </div>
+          <div class="fade-in fade-in-delay-1">
+            <div class="hero-overview-stats" id="statsGrid">
+              <!-- Dynamically populated by site.js -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header text-center">
+          <p class="section-label">Features</p>
+          <h2 class="section-title">Why Choose Better Bedwars?</h2>
+          <p class="section-subtitle" style="margin: 0 auto;">Every texture is designed with competitive Bedwars in mind.</p>
+        </div>
+        <div class="features-grid" id="featuresGrid">
+          <!-- Populated by site.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Packs Section -->
+    <section class="section" style="background: var(--bg-secondary);">
+      <div class="container">
+        <div class="section-header text-center">
+          <p class="section-label">Texture Packs</p>
+          <h2 class="section-title">Available Packs</h2>
+          <p class="section-subtitle" style="margin: 0 auto;">All packs from our Modrinth collection.</p>
+        </div>
+        <div id="packsList"></div>
+        <div class="text-center mt-32">
+          <a href="/pages/packs.html" class="btn">View All Packs</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header text-center">
+          <p class="section-label">Gallery</p>
+          <h2 class="section-title">See It in Action</h2>
+          <p class="section-subtitle" style="margin: 0 auto;">Screenshots from our featured packs.</p>
+        </div>
+        <div class="gallery-grid" id="galleryGrid"></div>
+      </div>
+    </section>
+
+    <!-- Announcements -->
+    <section class="section" style="background: var(--bg-secondary);">
+      <div class="container">
+        <div class="section-header text-center">
+          <p class="section-label">Announcements</p>
+          <h2 class="section-title">Latest News</h2>
+          <p class="section-subtitle" style="margin: 0 auto;">Stay up to date with the latest releases and updates.</p>
+        </div>
+        <div id="announcementsList"></div>
+        <div class="text-center mt-32">
+          <a href="/pages/changelog.html" class="btn">View All Updates</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick Download -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header text-center">
+          <p class="section-label">Download</p>
+          <h2 class="section-title">Get the Pack</h2>
+          <p class="section-subtitle" style="margin: 0 auto;">Free to download. Available on multiple platforms.</p>
+        </div>
+        <div class="flex-center flex-wrap" style="gap: 12px;" id="quickDownloadButtons"></div>
+      </div>
+    </section>
+
+    <!-- Community / Server -->
+    <section class="section" style="background: var(--bg-secondary);">
+      <div class="container">
+        <div class="hero-overview-grid">
+          <div class="fade-in">
+            <p class="section-label">Community</p>
+            <h2 class="section-title">Join Our Community</h2>
+            <p>Connect with thousands of players. Join our Discord, follow us on social media, and be part of the community.</p>
+            <div class="flex-wrap mt-24">
+              <a href="https://discord.gg/jADnherbZS" target="_blank" rel="noopener" class="btn btn-primary">Join Discord</a>
+              <a href="https://youtube.com/@betterbedwars" target="_blank" rel="noopener" class="btn">YouTube</a>
+              <a href="https://instagram.com/betterbedwars" target="_blank" rel="noopener" class="btn">Instagram</a>
+              <a href="https://tiktok.com/@betterbedwars" target="_blank" rel="noopener" class="btn">TikTok</a>
+            </div>
+          </div>
+          <div class="fade-in fade-in-delay-1">
+            <p class="section-label">Server</p>
+            <h2 class="section-title">Play With Us</h2>
+            <p>Join the official Better Bedwars Minecraft server.</p>
+            <div class="mt-24">
+              <div class="server-ip-box" style="display: inline-flex;">
+                <span class="server-status server-status--online">
+                  <span class="server-status-dot server-status-dot--online"></span> Online
+                </span>
+                <span class="server-ip-text">play.betterbedwars.com</span>
+              </div>
+            </div>
+            <div class="mt-16">
+              <a href="/pages/server.html" class="btn">Server Details</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

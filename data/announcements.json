@@ -1,0 +1,43 @@
+{
+  "announcements": [
+    {
+      "id": "v2-1-0-release",
+      "title": "Better Bedwars 2.1.0 is here!",
+      "date": "2026-05-15",
+      "excerpt": "Redesigned wool textures, optimised GUI elements, and improved Bedrock support — our biggest update yet.",
+      "content": "<p>We're excited to announce the release of Better Bedwars <strong>version 2.1.0</strong>!</p><p>This update brings a complete redesign of our wool textures for better block identification during fast-paced games, alongside significant GUI optimisations that reduce eye strain during long sessions.</p><p>Bedrock Edition players get texture scaling fixes for larger screens. We've also fixed several bugs including missing spectral arrow textures and z-fighting on certain block models.</p><p><a href=\"pack.html?id=betterbedwars\">View full changelog →</a></p>",
+      "type": "release",
+      "packId": "betterbedwars",
+      "featured": true
+    },
+    {
+      "id": "bedrock-support",
+      "title": "Bedrock Edition support has arrived!",
+      "date": "2026-03-01",
+      "excerpt": "Better Bedwars now supports both Java and Bedrock Editions. Download the pack for your platform.",
+      "content": "<p>After months of development, we're thrilled to announce that Better Bedwars is now available for <strong>Bedrock Edition</strong> (MCPE/Windows 10/iOS/Android)!</p><p>Version 2.0.0 marks our first cross-edition release, bringing the same PVP-optimised textures to Bedrock players. Download the .mcpack file from CurseForge or MCPEDL and start playing.</p><p>This is a major milestone for the project — one texture pack, two editions, endless Bedwars.</p>",
+      "type": "milestone",
+      "packId": "betterbedwars",
+      "featured": true
+    },
+    {
+      "id": "discord-launch",
+      "title": "Join our Discord community!",
+      "date": "2025-11-15",
+      "excerpt": "We've launched a Discord server for the Better Bedwars community. Get support, share feedback, and stay updated.",
+      "content": "<p>We've launched our official <strong>Discord server</strong>! This is the best place to:</p><ul><li>Get help with installation and troubleshooting</li><li>Share your feedback and suggestions</li><li>Stay up to date with development progress</li><li>Connect with other Bedwars players</li></ul><p><a href=\"https://discord.gg/jADnherbZS\" target=\"_blank\">Join the server →</a></p>",
+      "type": "community",
+      "featured": false
+    },
+    {
+      "id": "v2-0-0-release",
+      "title": "Better Bedwars 2.0.0 — A new era",
+      "date": "2026-03-01",
+      "excerpt": "Version 2.0.0 brings a complete overhaul with Bedrock support, new textures, and major improvements.",
+      "content": "<p>Version <strong>2.0.0</strong> is our biggest release yet. This major update completely overhauls all core textures, adds Bedrock Edition support for the first time, and introduces custom GUI elements across all inventory screens.</p><p>We've redesigned every sword and tool texture, enhanced block outlines for better bridging visibility, and optimised all textures for smaller file sizes.</p><p><a href=\"pack.html?id=betterbedwars\">View full changelog →</a></p>",
+      "type": "release",
+      "packId": "betterbedwars",
+      "featured": false
+    }
+  ]
+}

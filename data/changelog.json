@@ -1,0 +1,159 @@
+{
+  "entries": [
+    {
+      "version": "2.1.0",
+      "packId": "betterbedwars",
+      "releaseDate": "2026-05-15",
+      "features": [
+        "Completely redesigned wool texture set for better block identification",
+        "New animated overlay for enchanted items",
+        "Enhanced bed textures with team-colour accents"
+      ],
+      "improvements": [
+        "Optimised GUI container backgrounds for less eye strain",
+        "Refined sword blade shapes for cleaner first-person view",
+        "Improved contrast on health and hunger icons",
+        "Bedrock Edition: Fixed texture scaling on larger screens"
+      ],
+      "fixes": [
+        "Fixed missing texture on spectral arrows",
+        "Fixed z-fighting on certain block models",
+        "Resolved inventory lag when hovering over items"
+      ],
+      "compatibilityChanges": [
+        "Updated pack format for Minecraft 1.21.4+",
+        "Improved Bedrock Edition support — now compatible with 1.21+"
+      ],
+      "knownIssues": [
+        "Shields retain default texture on some resource pack loaders"
+      ]
+    },
+    {
+      "version": "2.0.0",
+      "packId": "betterbedwars",
+      "releaseDate": "2026-03-01",
+      "features": [
+        "Major overhaul of all core textures",
+        "Bedrock Edition support — first cross-edition release",
+        "New custom GUI elements across inventory screens",
+        "Added support for Minecraft 1.21+ features"
+      ],
+      "improvements": [
+        "Complete redesign of sword and tool textures",
+        "Enhanced block outlines for improved bridging visibility",
+        "Optimised all textures for smaller file size",
+        "Better organisation of pack files for mod compatibility"
+      ],
+      "fixes": [
+        "Fixed incorrect item positions in hotbar",
+        "Fixed missing textures on several decorative blocks",
+        "Fixed font rendering issues on some systems"
+      ],
+      "compatibilityChanges": [
+        "Minimum Java Edition version remains 1.8.9",
+        "New Bedrock Edition support added for 1.21+"
+      ],
+      "knownIssues": [
+        "Some blocks may not render correctly with OptiFine shaders",
+        "Bedrock Edition: GUI chat background not themed"
+      ]
+    },
+    {
+      "version": "1.5.0",
+      "packId": "betterbedwars",
+      "releaseDate": "2025-12-10",
+      "features": [
+        "Refined PVP item textures for better competitive clarity"
+      ],
+      "improvements": [
+        "Performance optimisations reducing load times by ~30%",
+        "Improved texture mipmapping for distant blocks",
+        "Cleaner font rendering in menus"
+      ],
+      "fixes": [
+        "Fixed item duplication visual glitch when switching hotbar slots",
+        "Corrected pumpkin overlay transparency"
+      ],
+      "compatibilityChanges": [],
+      "knownIssues": [
+        "Minor misalignment on XP bar at higher GUI scales"
+      ]
+    },
+    {
+      "version": "1.4.0",
+      "packId": "betterbedwars",
+      "releaseDate": "2025-09-20",
+      "features": [
+        "All-new GUI texture set including buttons, slots, and backgrounds",
+        "Redesigned sword textures for all tiers (wood through diamond)"
+      ],
+      "improvements": [
+        "Inventory item icons are now higher contrast for quick scanning",
+        "Crafting interface UI elements better aligned"
+      ],
+      "fixes": [
+        "Fixed missing textures on certain arrow types",
+        "Fixed off-hand item rendering in first-person"
+      ],
+      "compatibilityChanges": [],
+      "knownIssues": []
+    },
+    {
+      "version": "1.3.0",
+      "packId": "betterbedwars",
+      "releaseDate": "2025-06-05",
+      "features": [
+        "Enhanced block textures for all core building materials"
+      ],
+      "improvements": [
+        "Performance improvements reducing memory usage by ~15%",
+        "Better colour consistency across wool blocks"
+      ],
+      "fixes": [
+        "Fixed texture bleeding on adjacent blocks",
+        "Corrected bed break particle colours"
+      ],
+      "compatibilityChanges": [],
+      "knownIssues": []
+    },
+    {
+      "version": "1.2.0",
+      "packId": "betterbedwars",
+      "releaseDate": "2025-03-12",
+      "features": [
+        "Custom items including tools, weapons, and food",
+        "New armour textures with cleaner designs",
+        "Refined user interface for inventory screens"
+      ],
+      "improvements": [
+        "Improved readability of item tooltips",
+        "Better differentiation between ore block types"
+      ],
+      "fixes": [
+        "Fixed skin layer transparency issues",
+        "Fixed rain texture rendering incorrectly"
+      ],
+      "compatibilityChanges": [],
+      "knownIssues": []
+    },
+    {
+      "version": "1.1.0",
+      "packId": "betterbedwars",
+      "releaseDate": "2025-01-08",
+      "features": [
+        "Initial public release of Better Bedwars texture pack",
+        "Core PVP-optimised textures for swords, bows, and tools",
+        "Basic GUI overhaul for inventory and hotbar",
+        "Custom block textures for Bedwars-specific blocks"
+      ],
+      "improvements": [
+        "Established visual identity and design language"
+      ],
+      "fixes": [
+        "Fixed initial release texture mapping errors"
+      ],
+      "compatibilityChanges": [],
+      "knownIssues": []
+    }
+  ]
+}
